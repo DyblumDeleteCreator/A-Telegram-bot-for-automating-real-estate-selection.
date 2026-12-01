@@ -2,3 +2,5 @@ aiogram
 aiosqlite
 pydantic
 python-dotenv
+requests
+beautifulsoup4
